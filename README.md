@@ -145,15 +145,6 @@ This project is uploaded as a single ZIP file.
 * Network monitoring (SNMP)
 
 ---
-
-## 👨‍💻 Author
-
-**Muhammad Fawad**
-Bachelor of Computer Engineering
-Bahria University Islamabad
-
----
-
 ## 📜 License
 
 This project is for **educational purposes** only.
